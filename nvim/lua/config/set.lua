@@ -22,6 +22,7 @@ vim.g.mapleader = " "
 
 vim.cmd("syntax enable")
 vim.cmd("filetype plugin indent on")
+vim.g.netrw_sort_options = "i"
 
 vim.opt.splitright = true
 vim.cmd("ca vG vertical Git")
